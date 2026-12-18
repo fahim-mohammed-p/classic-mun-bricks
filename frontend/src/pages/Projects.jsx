@@ -9,6 +9,8 @@ import { CONTACT_CONFIG } from '../config/contact';
 import CountUp from '../components/CountUp';
 import ProjectRouteMap from '../components/projects/ProjectRouteMap';
 import DistrictProjects from '../components/projects/DistrictProjects';
+import SnowBoundaryTrim from '../components/christmas/SnowBoundaryTrim';
+import FestiveStarfield from '../components/christmas/FestiveStarfield';
 import '../styles/projects.css';
 import '../styles/project-route.css';
 
@@ -176,6 +178,7 @@ const Projects = () => {
           ======================================================== */}
       <section className="projects-hero text-center">
         <div className="projects-hero-ambient" aria-hidden="true"></div>
+        <FestiveStarfield />
         <div className="container position-relative z-1">
           <div className="mx-auto" style={{ maxWidth: '720px' }}>
             <div className="projects-eyebrow mb-2">
@@ -258,6 +261,8 @@ const Projects = () => {
           04 — FINAL CALL TO ACTION
           ======================================================== */}
       <section className="projects-cta-section">
+        <SnowBoundaryTrim variant="snow-ledge" />
+        <FestiveStarfield />
         <div className="container position-relative z-1">
           <div className="mx-auto" style={{ maxWidth: '640px' }}>
             <h2 className="projects-cta-title">

@@ -1,5 +1,6 @@
 import React from 'react';
 import { useSEO } from '../context/SEOContext';
+import SnowBoundaryTrim from './christmas/SnowBoundaryTrim';
 
 const WhyChooseUs = () => {
   const { getHeading, getContent } = useSEO();
@@ -30,6 +31,7 @@ const WhyChooseUs = () => {
     <section className="section-padding bg-white border-top border-bottom border-secondary border-opacity-10">
       <div className="container">
         <div className="text-center mx-auto mb-5" style={{ maxWidth: '640px' }}>
+          <SnowBoundaryTrim variant="frost-filigree" />
           <span className="text-terracotta fw-bold small text-uppercase letter-spacing-1">
             Why Contractors Choose Us
           </span>

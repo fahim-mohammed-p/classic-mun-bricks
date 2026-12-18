@@ -5,6 +5,7 @@ import heroSlide2 from '../assets/hero-slides/hero-slide-2.webp';
 import heroSlide3 from '../assets/hero-slides/hero-slide-3.webp';
 import { useHeroNav } from '../context/HeroNavContext';
 import { useSEO } from '../context/SEOContext';
+import FestiveStarfield from './christmas/FestiveStarfield';
 
 /**
  * Slide Definitions:
@@ -186,6 +187,10 @@ const Hero = () => {
           );
         })}
       </div>
+
+      {/* Christmas Winter Atmosphere & Twinkling Stars */}
+      <div className="cmb-xmas-hero-atmosphere" aria-hidden="true" />
+      <FestiveStarfield />
 
       {/* Hero Content Layer - Clean, Elegant, No AI boxed callouts */}
       <div className="container position-relative hero-content-container">

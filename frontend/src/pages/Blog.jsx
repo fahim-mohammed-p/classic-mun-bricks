@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { API_ENDPOINTS } from '../config/api';
 import SEO from '../components/SEO';
 import { useSEO } from '../context/SEOContext';
+import FestiveStarfield from '../components/christmas/FestiveStarfield';
 import '../styles/blog.css';
 
 const BlogCardImage = ({ src, alt }) => {
@@ -104,6 +105,7 @@ const Blog = () => {
           ================================================================= */}
       <section className="blog-hero text-center">
         <div className="blog-hero-overlay" aria-hidden="true" />
+        <FestiveStarfield />
         <div className="container position-relative z-1">
           <span className="blog-hero-eyebrow">INSIGHTS & RESOURCES</span>
           <h1 className="blog-hero-title mb-2">

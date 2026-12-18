@@ -1,6 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../context/SEOContext';
+import SnowBoundaryTrim from './christmas/SnowBoundaryTrim';
+import FestiveStarfield from './christmas/FestiveStarfield';
 
 const FinalCTA = () => {
   const { getHeading, getContent } = useSEO();
@@ -14,6 +16,10 @@ const FinalCTA = () => {
 
       {/* Subtle Warm Terracotta Ambient Glow */}
       <div className="final-cta-glow-overlay" aria-hidden="true"></div>
+
+      {/* Festive Snow Ledge & Starlight */}
+      <SnowBoundaryTrim variant="snow-ledge" />
+      <FestiveStarfield />
 
       <div className="container position-relative z-2">
         <div className="mx-auto" style={{ maxWidth: '680px' }}>

@@ -2,11 +2,13 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { CONTACT_CONFIG } from '../config/contact';
 import BrandLogo from './BrandLogo';
+import SnowBoundaryTrim from './christmas/SnowBoundaryTrim';
 
 const Footer = () => {
   return (
-    <footer className="footer-custom">
-      <div className="container">
+    <footer className="footer-custom cmb-xmas-footer">
+      <SnowBoundaryTrim variant="snow-ledge" />
+      <div className="container position-relative z-2">
         <div className="row g-4">
           {/* Company Info */}
           <div className="col-lg-4 col-md-6">
@@ -106,8 +108,11 @@ const Footer = () => {
 
         {/* Footer Bottom */}
         <div className="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
-          <div>
-            &copy; {new Date().getFullYear()} Classic Mun Bricks. All rights reserved.
+          <div className="d-flex flex-wrap align-items-center justify-content-center gap-3">
+            <span>&copy; {new Date().getFullYear()} Classic Mun Bricks. All rights reserved.</span>
+            <span className="cmb-xmas-footer-wish">
+              <i className="bi bi-snow2" aria-hidden="true"></i> Season&apos;s Greetings
+            </span>
           </div>
           <div className="d-flex gap-4">
             <span className="text-light-50">Privacy Policy</span>

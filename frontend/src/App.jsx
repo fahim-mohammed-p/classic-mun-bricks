@@ -7,6 +7,7 @@ import { useCardAnimations } from './hooks/useCardAnimations';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
+import ChristmasExperience from './components/christmas/ChristmasExperience';
 
 // Pages
 import Home from './pages/Home';
@@ -54,6 +55,7 @@ function App() {
         </div>
         <Footer />
         <WhatsAppButton />
+        <ChristmasExperience />
       </div>
     </HeroNavProvider>
   </SEOProvider>

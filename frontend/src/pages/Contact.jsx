@@ -5,6 +5,8 @@ import SEO from '../components/SEO';
 import { useSEO } from '../context/SEOContext';
 import { CONTACT_CONFIG } from '../config/contact';
 import { API_ENDPOINTS } from '../config/api';
+import SnowBoundaryTrim from '../components/christmas/SnowBoundaryTrim';
+import FestiveStarfield from '../components/christmas/FestiveStarfield';
 import '../styles/contact.css';
 
 const ENQUIRY_TYPES = [
@@ -187,6 +189,7 @@ const Contact = () => {
           ======================================================== */}
       <section className="contact-hero text-center">
         <div className="contact-hero-overlay"></div>
+        <FestiveStarfield />
         <div className="container position-relative z-1">
           <div className="mx-auto" style={{ maxWidth: '640px' }}>
             <div className="contact-eyebrow mb-2">
@@ -555,8 +558,10 @@ const Contact = () => {
       {/* ========================================================
           SECTION 4 — FINAL VIRTUAL TOUR CTA
           ======================================================== */}
-      <section className="contact-final-cta text-center">
-        <div className="container">
+      <section className="contact-final-cta text-center position-relative overflow-hidden">
+        <SnowBoundaryTrim variant="snow-ledge" />
+        <FestiveStarfield />
+        <div className="container position-relative z-2">
           <div className="mx-auto" style={{ maxWidth: '620px' }}>
             <h3 className="h4 fw-bold text-white mb-2" style={{ fontFamily: 'var(--cmb-font-heading)' }}>
               Want to See How Our Bricks Are Made?

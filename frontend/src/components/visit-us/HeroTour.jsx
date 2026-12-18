@@ -1,6 +1,7 @@
 import React from 'react';
 import { useSEO } from '../../context/SEOContext';
 import heroImg from '../../assets/visit-us/01-material-processing.jpg';
+import FestiveStarfield from '../christmas/FestiveStarfield';
 
 /**
  * HeroTour Component
@@ -33,6 +34,7 @@ const HeroTour = ({ onStartTour }) => {
 
       {/* Deep Industrial Vignette & Gradient Overlay */}
       <div className="tour-hero-overlay" />
+      <FestiveStarfield />
 
       <div className="container position-relative z-2 text-center">
         {/* Eyebrow Badge */}

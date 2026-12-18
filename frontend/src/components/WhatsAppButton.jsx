@@ -1,5 +1,6 @@
 import React from 'react';
 import { CONTACT_CONFIG } from '../config/contact';
+import WhatsAppSnowCap from './christmas/WhatsAppSnowCap';
 
 /**
  * Global Floating Actions Component (Call + WhatsApp)
@@ -41,6 +42,7 @@ const WhatsAppButton = () => {
           title="Chat with us on WhatsApp"
           className="floating-action-btn whatsapp-float-btn"
         >
+          <WhatsAppSnowCap />
           <i className="bi bi-whatsapp whatsapp-icon"></i>
           <span className="whatsapp-tooltip d-none d-lg-inline-block">Chat with us</span>
         </a>

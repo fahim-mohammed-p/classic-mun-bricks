@@ -2,6 +2,8 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../../context/SEOContext';
 import FloatingBricks from '../FloatingBricks';
+import SnowBoundaryTrim from '../christmas/SnowBoundaryTrim';
+import FestiveStarfield from '../christmas/FestiveStarfield';
 
 /**
  * TourOutro Component
@@ -14,6 +16,8 @@ const TourOutro = () => {
   return (
     <section className="tour-outro-section text-center">
       <div className="tour-outro-overlay" />
+      <SnowBoundaryTrim variant="snow-ledge" />
+      <FestiveStarfield />
       <FloatingBricks variant="visit" />
       <div className="container position-relative z-2">
 

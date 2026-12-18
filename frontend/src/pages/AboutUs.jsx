@@ -4,6 +4,8 @@ import SEO from '../components/SEO';
 import { useSEO } from '../context/SEOContext';
 import { CONTACT_CONFIG } from '../config/contact';
 import CountUp from '../components/CountUp';
+import SnowBoundaryTrim from '../components/christmas/SnowBoundaryTrim';
+import FestiveStarfield from '../components/christmas/FestiveStarfield';
 import '../styles/about-us.css';
 
 const AboutUs = () => {
@@ -55,6 +57,7 @@ const AboutUs = () => {
           ======================================================== */}
       <section className="about-hero text-center">
         <div className="about-hero-overlay"></div>
+        <FestiveStarfield />
         <div className="container position-relative z-1">
           <div className="mx-auto" style={{ maxWidth: '640px' }}>
             <h1 className="about-hero-title mb-2">
@@ -106,6 +109,8 @@ const AboutUs = () => {
           ======================================================== */}
       <section className="about-stats-section reveal-on-scroll">
         <div className="about-stats-ambient"></div>
+        <SnowBoundaryTrim variant="snow-ledge" />
+        <FestiveStarfield />
         <div className="container position-relative z-1">
           <div className="mx-auto text-center" style={{ maxWidth: '840px' }}>
             {/* Clean Plain Experience Typography (No pill, oval, capsule, or border) */}
@@ -224,8 +229,10 @@ const AboutUs = () => {
       {/* ========================================================
           06 — FINAL CTA
           ======================================================== */}
-      <section className="about-final-cta text-center reveal-on-scroll">
-        <div className="container">
+      <section className="about-final-cta text-center reveal-on-scroll position-relative overflow-hidden">
+        <SnowBoundaryTrim variant="snow-ledge" />
+        <FestiveStarfield />
+        <div className="container position-relative z-2">
           <div className="mx-auto" style={{ maxWidth: '580px' }}>
             <h2 className="h3 fw-bold text-white mb-3" style={{ fontFamily: 'var(--cmb-font-heading)' }}>
               {getHeading('about_cta_h2', 'See Our Work.')}

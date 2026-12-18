@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import { useSEO } from '../context/SEOContext';
+import SnowBoundaryTrim from './christmas/SnowBoundaryTrim';
+import FestiveStarfield from './christmas/FestiveStarfield';
 import product01ViewA from '../assets/products/product-01-view-a.jpg';
 import product01ViewB from '../assets/products/product-01-view-b.jpg';
 import product01ViewC from '../assets/products/product-01-view-c.jpg';
@@ -171,6 +173,10 @@ const ProductShowcase = () => {
 
       {/* Subtle Warm Terracotta Ambient Glow */}
       <div className="product-showcase-glow-overlay" aria-hidden="true"></div>
+
+      {/* Festive Snow Ridge & Twinkling Stars */}
+      <SnowBoundaryTrim variant="snow-ledge" />
+      <FestiveStarfield />
 
       <div className="container position-relative z-2">
         {/* Section Header - Compact and Simple */}

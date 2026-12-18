@@ -1,0 +1,845 @@
+/* ==========================================================================
+   CLASSIC MUN BRICKS — CHRISTMAS WONDERLAND THEME SYSTEM
+   Architectural, Refined, Performant Festive Layer
+   Harmonized with Brand Terracotta (#B94F2E), Charcoal (#181818) & Gold
+   ========================================================================== */
+
+:root {
+  --cmb-xmas-pine-deep: #133124;
+  --cmb-xmas-pine: #1E4D38;
+  --cmb-xmas-pine-light: #2E6F50;
+  --cmb-xmas-crimson: #B82334;
+  --cmb-xmas-crimson-bright: #DF384A;
+  --cmb-xmas-gold: #D6A146;
+  --cmb-xmas-gold-bright: #FFE39E;
+  --cmb-xmas-snow: #FFFFFF;
+  --cmb-xmas-frost: #DCEBF7;
+  --cmb-xmas-ice: #B9D6EF;
+}
+
+/* ==========================================================================
+   1. GLOBAL CONTINUOUS SNOWFALL CANVAS
+   ========================================================================== */
+.cmb-xmas-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1032;
+  display: block;
+  user-select: none;
+}
+
+/* ==========================================================================
+   2. HERO WINTER ATMOSPHERE OVERLAY (SUBTLE AURORA & FROST RIM)
+   ========================================================================== */
+.cmb-xmas-hero-atmosphere {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+  background:
+    radial-gradient(
+      ellipse 70% 35% at 78% 12%,
+      rgba(214, 161, 70, 0.14) 0%,
+      rgba(185, 214, 239, 0.06) 48%,
+      transparent 75%
+    ),
+    radial-gradient(
+      ellipse 50% 40% at 15% 8%,
+      rgba(185, 214, 239, 0.11) 0%,
+      transparent 70%
+    );
+}
+
+/* Subtle festive twinkle stars in dark hero/footer skies */
+.cmb-xmas-starfield {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.cmb-xmas-star {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background-color: #FFF4D2;
+  box-shadow: 0 0 8px 2px rgba(255, 227, 158, 0.45);
+  opacity: 0.35;
+  animation: cmbXmasStarPulse var(--star-dur, 4.5s) ease-in-out infinite;
+  animation-delay: var(--star-delay, 0s);
+}
+
+@keyframes cmbXmasStarPulse {
+  0%, 100% {
+    opacity: 0.22;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.88;
+    transform: scale(1.3);
+  }
+}
+
+/* Sections 3 & 4 intentionally removed for a clean architectural header/corner look */
+
+/* ==========================================================================
+   5. SECTION BOUNDARY SNOW LEDGES & FROST FILIGREE DIVIDERS
+   ========================================================================== */
+.cmb-xmas-snow-ledge {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 20px;
+  pointer-events: none;
+  z-index: 4;
+  overflow: hidden;
+  user-select: none;
+}
+
+.cmb-xmas-snow-ledge svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@media (max-width: 767.98px) {
+  .cmb-xmas-snow-ledge {
+    height: 14px;
+  }
+}
+
+/* Delicate Frost & Holly Ribbon Accent for Light Sections */
+.cmb-xmas-frost-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: min(320px, 78%);
+  margin: 0 auto 1.25rem;
+  pointer-events: none;
+  user-select: none;
+}
+
+.cmb-xmas-frost-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(214, 161, 70, 0.45) 50%,
+    rgba(30, 77, 56, 0.35) 100%
+  );
+}
+
+.cmb-xmas-frost-line.is-right {
+  background: linear-gradient(
+    90deg,
+    rgba(30, 77, 56, 0.35) 0%,
+    rgba(214, 161, 70, 0.45) 50%,
+    transparent 100%
+  );
+}
+
+.cmb-xmas-frost-emblem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  color: var(--cmb-xmas-pine);
+  font-size: 0.8rem;
+}
+
+/* Subtle festive accent on dark footer */
+.footer-custom.cmb-xmas-footer {
+  position: relative;
+  overflow: hidden;
+}
+
+.cmb-xmas-footer-wish {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--cmb-xmas-gold-bright);
+  background: rgba(30, 77, 56, 0.32);
+  border: 1px solid rgba(214, 161, 70, 0.3);
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+}
+
+/* ==========================================================================
+   6. WHATSAPP FLOATING BUTTON — REALISTIC SNOW ACCUMULATION & SHEDDING
+   ========================================================================== */
+.whatsapp-float-btn {
+  overflow: visible !important;
+}
+
+.whatsapp-float-btn .whatsapp-icon {
+  position: relative;
+  z-index: 2;
+}
+
+.cmb-xmas-wa-snow-wrap {
+  position: absolute;
+  top: -7px;
+  left: -4px;
+  right: -4px;
+  height: 34px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Gradual accumulation of realistic snow pillow along the upper arc */
+.cmb-xmas-wa-snow-cap {
+  width: 100%;
+  height: 26px;
+  display: block;
+  transform-origin: 50% 85%;
+  filter: drop-shadow(0 2px 3px rgba(10, 48, 25, 0.32));
+  animation: cmbXmasSnowAccumulate 14s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes cmbXmasSnowAccumulate {
+  0% {
+    opacity: 0.25;
+    transform: translateY(4px) scaleX(0.72) scaleY(0.18);
+  }
+  28% {
+    opacity: 0.72;
+    transform: translateY(2px) scaleX(0.88) scaleY(0.55);
+  }
+  65% {
+    opacity: 0.94;
+    transform: translateY(0.5px) scaleX(0.97) scaleY(0.88);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scaleX(1) scaleY(1);
+  }
+}
+
+@media (hover: hover) {
+  .whatsapp-float-btn:hover .cmb-xmas-wa-snow-cap {
+    transform: translateY(-1px) scale(1.03);
+  }
+}
+
+/* Tiny snow crystals occasionally detaching and falling from the snow mound */
+.cmb-xmas-wa-shed-flake {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffffff 35%, #dcebf7 100%);
+  box-shadow: 0 0 4px rgba(255, 255, 255, 0.75);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cmb-xmas-wa-shed-flake.flake-1 {
+  top: 12px;
+  left: 5px;
+  width: 4.5px;
+  height: 4.5px;
+  animation: cmbXmasWaShedLeft 9.5s ease-in infinite 2.5s;
+}
+
+.cmb-xmas-wa-shed-flake.flake-2 {
+  top: 11px;
+  right: 6px;
+  width: 4px;
+  height: 4px;
+  animation: cmbXmasWaShedRight 11.5s ease-in infinite 5.8s;
+}
+
+.cmb-xmas-wa-shed-flake.flake-3 {
+  top: 14px;
+  left: 11px;
+  width: 3px;
+  height: 3px;
+  animation: cmbXmasWaShedLeft 14s ease-in infinite 9.2s;
+}
+
+.cmb-xmas-wa-shed-flake.flake-4 {
+  top: 13px;
+  right: 12px;
+  width: 3.5px;
+  height: 3.5px;
+  animation: cmbXmasWaShedRight 16s ease-in infinite 12.6s;
+}
+
+@keyframes cmbXmasWaShedLeft {
+  0%, 72% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(0.5);
+  }
+  76% {
+    opacity: 0.95;
+    transform: translate3d(-1px, 3px, 0) scale(1);
+  }
+  88% {
+    opacity: 0.8;
+    transform: translate3d(-4px, 16px, 0) scale(0.85);
+  }
+  96%, 100% {
+    opacity: 0;
+    transform: translate3d(-2px, 28px, 0) scale(0.45);
+  }
+}
+
+@keyframes cmbXmasWaShedRight {
+  0%, 70% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(0.5);
+  }
+  75% {
+    opacity: 0.95;
+    transform: translate3d(1px, 3px, 0) scale(1);
+  }
+  88% {
+    opacity: 0.78;
+    transform: translate3d(5px, 17px, 0) scale(0.82);
+  }
+  96%, 100% {
+    opacity: 0;
+    transform: translate3d(2px, 29px, 0) scale(0.4);
+  }
+}
+
+/* Mobile size fine-tuning for WhatsApp snow cap */
+@media (max-width: 991.98px) {
+  .cmb-xmas-wa-snow-wrap {
+    top: -6px;
+    left: -3px;
+    right: -3px;
+  }
+
+  .cmb-xmas-wa-snow-cap {
+    height: 22px;
+  }
+}
+
+/* ==========================================================================
+   7. ANIMATED FLYING SANTA CLAUS & REINDEER SLEIGH
+   ========================================================================== */
+.cmb-xmas-santa-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 205px;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1025; /* Strictly underneath Navbar (1030), above Hero sky without covering scrolled headings */
+  user-select: none;
+}
+
+.cmb-xmas-santa-rig {
+  position: absolute;
+  top: clamp(72px, 9.2vh, 96px);
+  left: 0;
+  width: clamp(150px, 14vw, 205px);
+  will-change: transform, opacity;
+  opacity: 0;
+  filter: drop-shadow(0 8px 14px rgba(10, 12, 18, 0.35));
+}
+
+.cmb-xmas-santa-rig.is-flying {
+  animation: cmbXmasSantaSkyArc 13s cubic-bezier(0.32, 0.04, 0.68, 0.96) forwards;
+}
+
+@keyframes cmbXmasSantaSkyArc {
+  0% {
+    opacity: 0;
+    transform: translate3d(-320px, 24px, 0) scale(0.84) rotate(-4deg);
+  }
+  8% {
+    opacity: 0.98;
+    transform: translate3d(4vw, 8px, 0) scale(0.92) rotate(-2.5deg);
+  }
+  32% {
+    opacity: 1;
+    transform: translate3d(32vw, -10px, 0) scale(1) rotate(0.5deg);
+  }
+  58% {
+    opacity: 1;
+    transform: translate3d(58vw, -4px, 0) scale(0.98) rotate(2deg);
+  }
+  86% {
+    opacity: 0.95;
+    transform: translate3d(88vw, -20px, 0) scale(0.9) rotate(-3deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(calc(100vw + 160px), -36px, 0) scale(0.82) rotate(-5deg);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .cmb-xmas-santa-layer {
+    height: 165px;
+  }
+
+  .cmb-xmas-santa-rig {
+    top: clamp(54px, 7.2vh, 68px);
+    width: clamp(120px, 28vw, 155px);
+  }
+}
+
+/* Internal Santa Sleigh Micro-Animations */
+.cmb-xmas-reindeer-team {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cmbXmasReindeerGallop 0.72s ease-in-out infinite alternate;
+}
+
+.cmb-xmas-reindeer-lead {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cmbXmasReindeerGallop 0.68s ease-in-out infinite alternate 0.2s;
+}
+
+@keyframes cmbXmasReindeerGallop {
+  0% {
+    transform: translateY(0px) rotate(-1.5deg);
+  }
+  100% {
+    transform: translateY(-3.2px) rotate(1.8deg);
+  }
+}
+
+.cmb-xmas-santa-arm {
+  transform-box: fill-box;
+  transform-origin: 85% 88%;
+  animation: cmbXmasSantaWave 1.1s ease-in-out infinite alternate;
+}
+
+@keyframes cmbXmasSantaWave {
+  0% {
+    transform: rotate(-10deg);
+  }
+  100% {
+    transform: rotate(14deg);
+  }
+}
+
+.cmb-xmas-rudolph-nose {
+  animation: cmbXmasRudolphGlow 1.1s ease-in-out infinite alternate;
+}
+
+@keyframes cmbXmasRudolphGlow {
+  0% {
+    opacity: 0.85;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+}
+
+/* Golden Stardust Trail Behind Sleigh */
+.cmb-xmas-stardust-trail {
+  position: absolute;
+  top: 26%;
+  left: -46%;
+  width: 52%;
+  height: 55%;
+  pointer-events: none;
+}
+
+.cmb-xmas-trail-spark {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, #FFF8DC 25%, #FFD166 70%, transparent 100%);
+  box-shadow: 0 0 8px rgba(255, 209, 102, 0.85);
+  animation: cmbXmasSparkleDrift var(--sp-dur, 1.4s) ease-out infinite;
+  animation-delay: var(--sp-delay, 0s);
+}
+
+@keyframes cmbXmasSparkleDrift {
+  0% {
+    opacity: 0.95;
+    transform: translate3d(18px, -2px, 0) scale(1);
+  }
+  65% {
+    opacity: 0.55;
+    transform: translate3d(-16px, 8px, 0) scale(0.75);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-34px, 16px, 0) scale(0.2);
+  }
+}
+
+/* ==========================================================================
+   8. ANIMATED INTERACTIVE CHRISTMAS SNOWMAN (BOTTOM-LEFT CORNER)
+   ========================================================================== */
+.cmb-xmas-snowman-dock {
+  position: fixed;
+  left: 14px;
+  bottom: 12px;
+  z-index: 1038;
+  pointer-events: none;
+  user-select: none;
+  transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cmb-xmas-snowman-dock.is-auto-tucked {
+  opacity: 0.14;
+  transform: translateY(12px) scale(0.84);
+}
+
+.cmb-xmas-snowman-dock.is-minimized {
+  transform: translateX(-6px);
+}
+
+@media (max-width: 991.98px) {
+  .cmb-xmas-snowman-dock {
+    left: 10px;
+    bottom: calc(64px + 8px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .cmb-xmas-snowman-dock {
+    left: 6px;
+    bottom: calc(64px + 6px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+.cmb-xmas-snowman-stage {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-end;
+}
+
+.cmb-xmas-snowman-btn {
+  pointer-events: auto;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  width: 94px;
+  cursor: pointer;
+  position: relative;
+  display: block;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+}
+
+.cmb-xmas-snowman-btn:focus-visible {
+  outline: 2px solid var(--cmb-xmas-gold);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+@media (hover: hover) {
+  .cmb-xmas-snowman-btn:hover {
+    transform: translateY(-2px) scale(1.03);
+  }
+}
+
+.cmb-xmas-snowman-btn:active {
+  transform: scale(0.95);
+}
+
+@media (max-width: 991.98px) {
+  .cmb-xmas-snowman-btn {
+    width: 72px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .cmb-xmas-snowman-btn {
+    width: 54px;
+  }
+}
+
+@media (max-width: 360px) {
+  .cmb-xmas-snowman-btn {
+    width: 48px;
+  }
+}
+
+/* Snowman Tuck/Restore Micro Control */
+.cmb-xmas-snowman-tuck-btn {
+  pointer-events: auto;
+  position: absolute;
+  top: 2px;
+  right: -6px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(24, 24, 24, 0.72);
+  backdrop-filter: blur(4px);
+  color: #FFFFFF;
+  font-size: 0.65rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+  z-index: 4;
+}
+
+.cmb-xmas-snowman-stage:hover .cmb-xmas-snowman-tuck-btn,
+.cmb-xmas-snowman-stage:focus-within .cmb-xmas-snowman-tuck-btn {
+  opacity: 0.9;
+}
+
+@media (max-width: 991.98px) {
+  .cmb-xmas-snowman-tuck-btn {
+    width: 17px;
+    height: 17px;
+    right: -4px;
+  }
+
+  .cmb-xmas-snowman-stage:has(.is-excited) .cmb-xmas-snowman-tuck-btn {
+    opacity: 0.85;
+  }
+}
+
+.cmb-xmas-snowman-tuck-btn:hover {
+  background: var(--cmb-xmas-crimson);
+  opacity: 1;
+}
+
+.cmb-xmas-snowman-restore-btn {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: rgba(24, 24, 24, 0.84);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(214, 161, 70, 0.45);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.35rem 0.6rem;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.cmb-xmas-snowman-restore-btn:hover {
+  transform: scale(1.05);
+  background: var(--cmb-xmas-pine);
+}
+
+/* Snowman Greeting Bubble on Tap/Click */
+.cmb-xmas-snowman-greeting {
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 6px;
+  background: rgba(24, 24, 24, 0.92);
+  color: #FFF9EB;
+  border: 1px solid rgba(214, 161, 70, 0.55);
+  border-radius: 10px;
+  padding: 0.32rem 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+  animation: cmbXmasGreetingPop 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 5;
+}
+
+.cmb-xmas-snowman-greeting::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 18px;
+  border-width: 5px 5px 0 5px;
+  border-style: solid;
+  border-color: rgba(24, 24, 24, 0.92) transparent transparent transparent;
+}
+
+@keyframes cmbXmasGreetingPop {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Snowman SVG Internal Parts Animation */
+.cmb-xmas-snowman-head {
+  transform-box: fill-box;
+  transform-origin: 50% 92%;
+  animation: cmbXmasSnowmanHeadBob 9.5s ease-in-out infinite;
+}
+
+@keyframes cmbXmasSnowmanHeadBob {
+  0%, 42%, 100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  48% {
+    transform: rotate(-4.5deg) translateY(0.5px);
+  }
+  56% {
+    transform: rotate(3.8deg) translateY(-0.5px);
+  }
+  64% {
+    transform: rotate(0deg) translateY(0);
+  }
+}
+
+.cmb-xmas-snowman-eye {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cmbXmasSnowmanBlink 5.2s ease-in-out infinite;
+}
+
+@keyframes cmbXmasSnowmanBlink {
+  0%, 44%, 48%, 92%, 96%, 100% {
+    transform: scaleY(1);
+  }
+  46%, 94% {
+    transform: scaleY(0.1);
+  }
+}
+
+.cmb-xmas-snowman-wave-arm {
+  transform-box: fill-box;
+  transform-origin: 12% 85%;
+  animation: cmbXmasSnowmanWave 10.5s ease-in-out infinite;
+}
+
+.cmb-xmas-snowman-btn.is-excited .cmb-xmas-snowman-wave-arm {
+  animation: cmbXmasSnowmanWaveExcited 0.45s ease-in-out infinite alternate;
+}
+
+.cmb-xmas-snowman-btn.is-excited .cmb-xmas-snowman-svg {
+  animation: cmbXmasSnowmanHop 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes cmbXmasSnowmanWave {
+  0%, 58%, 100% {
+    transform: rotate(0deg);
+  }
+  64% {
+    transform: rotate(-22deg);
+  }
+  70% {
+    transform: rotate(10deg);
+  }
+  76% {
+    transform: rotate(-20deg);
+  }
+  82% {
+    transform: rotate(8deg);
+  }
+  88% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes cmbXmasSnowmanWaveExcited {
+  0% {
+    transform: rotate(-26deg);
+  }
+  100% {
+    transform: rotate(16deg);
+  }
+}
+
+@keyframes cmbXmasSnowmanHop {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  45% {
+    transform: translateY(-7px);
+  }
+}
+
+.cmb-xmas-snowman-scarf-tail {
+  transform-box: fill-box;
+  transform-origin: 15% 10%;
+  animation: cmbXmasScarfFlutter 3.8s ease-in-out infinite alternate;
+}
+
+@keyframes cmbXmasScarfFlutter {
+  0% {
+    transform: rotate(-2deg) skewX(0deg);
+  }
+  100% {
+    transform: rotate(4.5deg) skewX(-3deg);
+  }
+}
+
+/* Snowman Snow Flurry Burst on Interaction */
+.cmb-xmas-snowman-burst {
+  position: absolute;
+  inset: -12px;
+  pointer-events: none;
+}
+
+.cmb-xmas-burst-dot {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 6px rgba(220, 235, 247, 0.9);
+  animation: cmbXmasSnowBurst 0.95s ease-out forwards;
+}
+
+@keyframes cmbXmasSnowBurst {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--bx, 18px), var(--by, -28px), 0) scale(1.1);
+  }
+}
+
+/* ==========================================================================
+   9. ACCESSIBILITY: PREFERS REDUCED MOTION
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .cmb-xmas-snow-canvas,
+  .cmb-xmas-santa-layer,
+  .cmb-xmas-wa-shed-flake,
+  .cmb-xmas-snowman-burst {
+    display: none !important;
+  }
+
+  .cmb-xmas-wa-snow-cap {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .cmb-xmas-snowman-head,
+  .cmb-xmas-snowman-eye,
+  .cmb-xmas-snowman-wave-arm,
+  .cmb-xmas-snowman-scarf-tail,
+  .cmb-xmas-star {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}

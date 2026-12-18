@@ -1,5 +1,6 @@
 import React from 'react';
 import { useSEO } from '../context/SEOContext';
+import SnowBoundaryTrim from './christmas/SnowBoundaryTrim';
 import gallery01 from '../assets/gallery/gallery-01.jpeg';
 import gallery02 from '../assets/gallery/gallery-02.jpeg';
 import gallery03 from '../assets/gallery/gallery-03.jpeg';
@@ -29,6 +30,7 @@ const HomeGallery = () => {
   return (
     <section className="home-gallery-section" aria-label="Visual Gallery">
       <div className="container text-center home-gallery-header">
+        <SnowBoundaryTrim variant="frost-filigree" />
         <span className="home-gallery-eyebrow">GALLERY</span>
         <h2 className="home-gallery-title">{getHeading('home_gallery_h2', 'Our Gallery')}</h2>
         <p className="home-gallery-subtitle">
